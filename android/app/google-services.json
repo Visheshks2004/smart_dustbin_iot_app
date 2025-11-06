@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "810951208195",
+    "firebase_url": "https://smart-dustbin-71083-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-dustbin-71083",
+    "storage_bucket": "smart-dustbin-71083.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810951208195:android:feb0000fdb1046b336cd36",
+        "android_client_info": {
+          "package_name": "com.example.smart_dustbin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJxwHNbOHu3aPbYZQPMDBbDk0tag258Ls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
